@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Scoreur Billard">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>Scoreur de billard</title>
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="topbar">
+      <label>Joueurs
+        <select id="playerCount">
+          <option>2</option><option>3</option><option>4</option><option>5</option>
+          <option>6</option><option>7</option><option>8</option>
+        </select>
+      </label>
+      <button id="applyPlayers" class="small">Appliquer</button>
+    </header>
+
+    <h1>SCOREUR DE BILLARD</h1>
+    <section class="clock-panel">
+      <div id="timer" class="timer">00:45</div>
+      <div id="roadTitle" class="road-title">ROAD TO 5</div>
+      <div class="settings-row">
+        <button id="roadSettings" class="gold-button">⚙ Paramètres ROAD TO</button>
+      </div>
+      <div class="settings-row">
+        <button id="timerToggle" class="gold-button">Démarrer</button>
+        <button id="timerReset" class="gold-button">Réinitialiser</button>
+        <button id="timerSettings" class="gold-button">⚙ Temps</button>
+      </div>
+    </section>
+
+    <section class="duel-bar">
+      <strong id="duelTitle">PARTIE À DEUX</strong>
+      <button id="chooseDuel" class="gold-button">Choisir le casseur</button>
+    </section>
+
+    <section id="waiting" class="waiting hidden"></section>
+    <section id="players" class="players"></section>
+
+    <footer class="footer">
+      <button id="undo" class="gold-button">Annuler</button>
+      <button id="newGame" class="gold-button">Nouvelle manche</button>
+    </footer>
+  </main>
+
+  <dialog id="dialog">
+    <form method="dialog" id="dialogForm">
+      <h2 id="dialogTitle">Paramètres</h2>
+      <div id="dialogBody"></div>
+      <div class="dialog-actions">
+        <button value="cancel" class="gold-button">Annuler</button>
+        <button id="dialogOk" value="ok" class="gold-button">Valider</button>
+      </div>
+    </form>
+  </dialog>
+  <script src="Java.js"></script>
+</body>
+</html>

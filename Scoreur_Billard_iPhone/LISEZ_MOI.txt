@@ -1,0 +1,21 @@
+SCOREUR DE BILLARD – VERSION IPHONE
+
+OUVERTURE DIRECTE
+- Aucun écran de connexion.
+- Aucun identifiant ni mot de passe à saisir.
+- À l'ouverture, le scoreur s'affiche directement.
+
+INSTALLATION SUR IPHONE
+1. Publie les fichiers de ce dossier sur GitHub Pages.
+2. Ouvre l'adresse du site dans Safari sur l'iPhone.
+3. Appuie sur Partager, puis « Sur l'écran d'accueil ».
+4. Ouvre ensuite l'icône Scoreur de billard : le scoreur apparaît directement.
+
+FICHIERS
+- index.html : écran principal
+- style.css : apparence
+- Java.js : fonctionnement
+- manifest.json et sw.js : installation et fonctionnement hors ligne après chargement
+
+Les réglages et scores sont enregistrés dans le stockage local du navigateur de l'appareil.
+Cette version web n'affiche aucun formulaire de connexion.
